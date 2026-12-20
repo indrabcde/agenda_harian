@@ -1,0 +1,6 @@
+{
+  "name": "Agenda Harian",
+  "description": "Aplikasi Agenda Harian untuk mencatat dan mengelola daftar kegiatan sehari-hari menggunakan arsitektur MVVM dan Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
